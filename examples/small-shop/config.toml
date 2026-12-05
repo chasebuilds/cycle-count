@@ -1,0 +1,35 @@
+# Example settings for a small shop. All names and numbers are invented.
+[classification]
+basis = "value"
+a_cut = 0.70
+b_cut = 0.90
+
+[schedule]
+start = "2026-01-12"
+days = 120
+holidays = ["2026-02-16"]
+counters = 1
+hours_per_day = 0.25
+minutes_per_count = 2
+
+[schedule.frequency]
+A = 12
+B = 6
+C = 2
+
+[tolerance]
+mode = "both"
+A = { pct = 0.0, value = 10 }
+B = { pct = 0.02, value = 25 }
+C = { pct = 0.05, value = 50 }
+
+[variance]
+approval_limit = 50
+
+# Headers in this shop's exports that the auto-detect would not guess.
+[columns.snapshots]
+as_of = "Snapshot At"
+[columns.counts]
+counted_at = "Count Time"
+[columns.movements]
+at = "Posted At"
