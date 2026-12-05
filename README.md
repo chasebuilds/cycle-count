@@ -204,6 +204,7 @@ Tests write only to pytest's `tmp_path`. CI runs ruff and pytest on Ubuntu and W
 
 - [stock-forecast](https://github.com/chasebuilds/stock-forecast): inventory demand forecasting and reorder points
 - [mrp-lite](https://github.com/chasebuilds/mrp-lite): material requirements planning with lot sizing and pegging
+- [inv-valuation](https://github.com/chasebuilds/inv-valuation): FIFO, LIFO and average costing, NRV and landed cost
 
 ## License
 
